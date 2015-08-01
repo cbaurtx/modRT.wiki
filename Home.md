@@ -22,3 +22,8 @@ The USART hardware needs a clock which determines USART timing. I use the intern
 There are separate buffers for transmission and reception. the first byte of the buffer indicates the buffer length. Both buffers are declared as global variables (no dynamic memory allocation).
 
 Xmega processors have a hardware to calculate CRC16 but they have the wrong polynomial representation and CRC16 has to be computed by software. 
+
+### Licenses
+FreeRTOS is governed by a modified GPL. See file license.txt for details. 
+This software may be modified and distributed under the terms of the MIT license. Refer to the file license.MIT file for details.
+
