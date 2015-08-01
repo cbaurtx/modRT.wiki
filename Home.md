@@ -25,5 +25,5 @@ Xmega processors have a hardware to calculate CRC16 but they have the wrong poly
 
 ### Licenses
 FreeRTOS is governed by a modified GPL. See file license.txt for details. 
-This software may be modified and distributed under the terms of the MIT license. Refer to the file license.MIT file for details.
+modRT may be modified and distributed under the terms of the MIT license. Refer to the file license.MIT for details. To identify if a source file belongs to modRT check the first lines of the source file. 
 
