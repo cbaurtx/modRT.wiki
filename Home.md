@@ -23,8 +23,15 @@ There are separate buffers for transmission and reception. the first byte of the
 
 Xmega processors have a hardware to calculate CRC16 but they have the wrong polynomial representation and CRC16 has to be computed by software. 
 
+### Modbus
+This implementation is based on Modbus specification 1.1b3
+
+During initialization the modbus slave address is set to 1 if button SW1 is pressed. Use this feature if the unit is connected for the first time or the modbus slave address is not known.
+If SW1 is not pushed the modbus slave address is read from EEPROM address 0x0000. To change the modbus slave address write to modbus register 0x0000. The new slave address only goes into effect
+after the ACK was sent to the master.
+
 ### Not implemented
-1. Modbus functions returning NACK
+1. These Modbus functions return NACK
     *  modbusReadInputRegister      (0x04)
     *  modbusWriteSingleRegister    (0x06)
     *  modbusReadExceptionStatus    (0x07)
@@ -37,8 +44,9 @@ Xmega processors have a hardware to calculate CRC16 but they have the wrong poly
     *  modbusMaskWriteRegister      (0x16)
     *  modbusReadWriteMultipleRegisters     (0x17)
     *  modbusReadFIFOqueue                  (0x18)
-
 2. Modbus and communication error counters
+3. Modbus broadcasting to slave address 0
+4. Silent mode
 
 ### Licenses
 FreeRTOS is governed by a modified GPL. See file license.txt for details. 
