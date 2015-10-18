@@ -35,7 +35,6 @@ after the ACK was sent to the master.
     *  modbusReadInputRegister      (0x04)
     *  modbusWriteSingleRegister    (0x06)
     *  modbusReadExceptionStatus    (0x07)
-    *  modbusDiagnostic             (0x08)
     *  modbusGetComEventCounter     (0x0b)
     *  modbusGetComEventLog         (0x0c)
     *  modbusReportServerID         (0x11)
@@ -44,9 +43,6 @@ after the ACK was sent to the master.
     *  modbusMaskWriteRegister      (0x16)
     *  modbusReadWriteMultipleRegisters     (0x17)
     *  modbusReadFIFOqueue                  (0x18)
-2. Modbus and communication error counters
-3. Modbus broadcasting to slave address 0
-4. Silent mode
 
 ### Licenses
 FreeRTOS is governed by a modified GPL. See file license.txt for details. 
